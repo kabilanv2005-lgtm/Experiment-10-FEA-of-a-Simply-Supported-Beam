@@ -33,10 +33,8 @@ RESULT:
 The given simulation was completed.
 
 IMAGE:
-
-<img width="1917" height="1078" alt="ssb" src="https://github.com/user-attachments/assets/c3ce218d-6467-44fb-8935-21745fdeafb4" />
+<img width="1600" height="851" alt="EX 10" src="https://github.com/user-attachments/assets/265658e5-c3c5-48a8-9731-be3c4238f537" />
 
 
 FILE:
-
-https://drive.google.com/file/d/1evd4ec5U6bMuNF5WK8EP13qmNzKjNMys/view?usp=drive_link
+https://drive.google.com/file/d/1yoqGadrQ-tmT7s_TabJ2qijacREE2EKm/view?usp=drivesdk
